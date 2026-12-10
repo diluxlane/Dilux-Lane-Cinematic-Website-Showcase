@@ -1,6 +1,6 @@
 # Dilux Lane — Cinematic
 
-A cinematographer portfolio website with a pinned 3D frames wall and three media stages, adapted by Zyberlane.
+A cinematographer portfolio concept project with a pinned 3D frames wall and three media stages, adapted by Zyberlane.
 
 **Live demo:** https://dilux-lane-cinematic-website-zyberlane.vercel.app
 
